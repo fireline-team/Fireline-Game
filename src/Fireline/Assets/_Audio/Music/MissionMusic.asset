@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c5f339169e364a2bac4d02d7785a645, type: 3}
+  m_Name: MissionMusic
+  m_EditorClassIdentifier: Fireline.Gameplay::AdaptiveMusic
+  intensities:
+  - clip: {fileID: 0}
+    entryPoints: []
+    volume: 1
+  - clip: {fileID: 0}
+    entryPoints: []
+    volume: 1
+  - clip: {fileID: 0}
+    entryPoints: []
+    volume: 1
+  bpm: 120
+  beatsPerBar: 4
+  firstBeatOffset: 0
+  switchOn: 2
+  startFrom: 0
+  crossfade: 0.1
+  volume: 0.6
+  mixerGroup: {fileID: 0}

@@ -423,6 +423,7 @@ MonoBehaviour:
   shakeTime: 0.25
   statusText: {fileID: 0}
   playerLabel: {fileID: 6694105674605485019}
+  playerBadge: {fileID: 2757476542901844703}
   playerColorTargets:
   - {fileID: 2757476542901844703}
 --- !u!1 &3892126078147526183

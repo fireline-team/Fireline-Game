@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Fireline.Gameplay::PlayerProfile
   displayName: P2
   color: {r: 0.9882353, g: 0.8235294, b: 0.3019608, a: 1}
+  bodySprites: {fileID: 11400000, guid: e5eea703e301e436eb0de2e4a4a7f475, type: 2}
+  hudBadge: {fileID: 6873439371066745965, guid: 5e461c5433e7c4f5a8e52997cd2e5c0a, type: 3}
   healthExpressions: []
   hitExpression: {fileID: 0}
   downedExpression: {fileID: 0}

@@ -68,6 +68,18 @@ public class DirectionalSprite : MonoBehaviour
         Apply(current);
     }
 
+    /// <summary>
+    /// Swaps in a different set of poses and walk cycles (e.g. a player's colored uniform).
+    /// Null keeps the current art.
+    /// </summary>
+    public void SetSprites(DirectionalSpriteSet set)
+    {
+        if (set == null) return;
+        if (set.Poses != null && set.Poses.Length > 0) poses = set.Poses;
+        if (set.WalkCycles != null && set.WalkCycles.Length > 0) walkCycles = set.WalkCycles;
+        if (spriteRenderer != null) Apply(current); // show the new art right away
+    }
+
     /// <summary>Face a direction explicitly (e.g. aim). Pass Vector2.zero to go back to movement-based facing.</summary>
     public void SetFacing(Vector2 direction)
     {

@@ -72,6 +72,8 @@ public class PlayerHud : MonoBehaviour
     [SerializeField] private TMP_Text playerLabel;
 
     [Header("Player Identity")]
+    [Tooltip("The badge frame around the portrait. Shows the player's own badge art from their profile, if it has one.")]
+    [SerializeField] private Image playerBadge;
     [Tooltip("Tinted with the player's color when the panel is bound, e.g. the badge outline, the name label. Any UI Image or Text works.")]
     [SerializeField] private Graphic[] playerColorTargets = new Graphic[0];
 
@@ -98,6 +100,7 @@ public class PlayerHud : MonoBehaviour
     private Sprite[] _healthFaces;
     private Sprite _hitFace;
     private Sprite _downedFace;
+    private Sprite _defaultBadge;
 
     private float _hitExpressionLeft;
     private float _shakeLeft;
@@ -284,6 +287,11 @@ public class PlayerHud : MonoBehaviour
         }
 
         var profile = identity.Profile;
+        if (playerBadge != null)
+        {
+            if (_defaultBadge == null) _defaultBadge = playerBadge.sprite;
+            playerBadge.sprite = profile != null && profile.HudBadge != null ? profile.HudBadge : _defaultBadge;
+        }
         bool custom = profile != null && profile.HasPortrait;
         _healthFaces = custom && profile.HealthExpressions != null && profile.HealthExpressions.Length > 0
             ? profile.HealthExpressions : healthExpressions;

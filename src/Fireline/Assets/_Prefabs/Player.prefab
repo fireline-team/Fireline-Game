@@ -120,6 +120,8 @@ GameObject:
   - component: {fileID: 6649550115121710301}
   - component: {fileID: 306204608767095612}
   - component: {fileID: 489416433773328999}
+  - component: {fileID: 9130285882058483051}
+  - component: {fileID: 9197633947300136218}
   m_Layer: 3
   m_Name: Player
   m_TagString: Player
@@ -641,6 +643,42 @@ MonoBehaviour:
   fadeTime: 0.2
   flashRate: 6
   fillSpeed: 14
+--- !u!114 &9130285882058483051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 591240336905840500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8a22920131b04f4b82cbe9d8d246370, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Fireline.Gameplay::DashCooldownIndicator
+  arcDegrees: 180
+  gap: 0.06
+  width: 0.05
+  fallbackDiameter: 1.2
+  fillColor: {r: 1, g: 1, b: 1, a: 0.85}
+  trackColor: {r: 1, g: 1, b: 1, a: 0.18}
+  fadeOutTime: 0.35
+  blinkWhenReady: 1
+  blinkTint: {r: 0.7, g: 0.7, b: 0.75, a: 1}
+  blinkTime: 0.22
+--- !u!114 &9197633947300136218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 591240336905840500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6ad8b0519c59440e8d3f0127ec5c91f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Fireline.Gameplay::PlayerAudio
+  axeSwing: {fileID: 11400000, guid: 18b22757e0d8c4a77bd6144850fe9f32, type: 2}
+  hoseSpray: {fileID: 11400000, guid: e1303952b02b447838c299629c7a9a27, type: 2}
 --- !u!1 &1376534921308105634
 GameObject:
   m_ObjectHideFlags: 0

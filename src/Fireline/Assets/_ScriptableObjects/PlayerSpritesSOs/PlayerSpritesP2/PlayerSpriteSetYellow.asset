@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05aec8e5695b8487688ce00236f3dc96, type: 3}
+  m_Name: PlayerSpriteSetYellow
+  m_EditorClassIdentifier: Fireline.Gameplay::DirectionalSpriteSet
+  poses:
+  - {fileID: 8291268780016035634, guid: 9d676d554ee334a409d7df9aad7c0d85, type: 3}
+  - {fileID: -496643061, guid: 9d676d554ee334a409d7df9aad7c0d85, type: 3}
+  - {fileID: -574198714, guid: 9d676d554ee334a409d7df9aad7c0d85, type: 3}
+  - {fileID: -1891993607, guid: 9d676d554ee334a409d7df9aad7c0d85, type: 3}
+  - {fileID: 38778034, guid: 9d676d554ee334a409d7df9aad7c0d85, type: 3}
+  walkCycles:
+  - frames:
+    - {fileID: 4821838681316048722, guid: e078819b1900240c0a392a766d8badb3, type: 3}
+    - {fileID: -269947317, guid: e078819b1900240c0a392a766d8badb3, type: 3}
+    - {fileID: -2057493115, guid: e078819b1900240c0a392a766d8badb3, type: 3}
+    - {fileID: 1362663379, guid: e078819b1900240c0a392a766d8badb3, type: 3}
+  - frames:
+    - {fileID: 8081723945135940522, guid: 0e1db57502fb946c5ace356c53bee5c2, type: 3}
+    - {fileID: -520826896, guid: 0e1db57502fb946c5ace356c53bee5c2, type: 3}
+    - {fileID: 588699108, guid: 0e1db57502fb946c5ace356c53bee5c2, type: 3}
+    - {fileID: 1497241392, guid: 0e1db57502fb946c5ace356c53bee5c2, type: 3}
+  - frames:
+    - {fileID: -6339588571193452777, guid: 682a4bf4ab0b444c389c3cc163cb3924, type: 3}
+    - {fileID: 871127411, guid: 682a4bf4ab0b444c389c3cc163cb3924, type: 3}
+    - {fileID: -371760917, guid: 682a4bf4ab0b444c389c3cc163cb3924, type: 3}
+    - {fileID: 1879811063, guid: 682a4bf4ab0b444c389c3cc163cb3924, type: 3}
+  - frames:
+    - {fileID: -4493853440862710193, guid: e7083cc9d1a17414785e4ba7df8fbdcf, type: 3}
+    - {fileID: 2091497820, guid: e7083cc9d1a17414785e4ba7df8fbdcf, type: 3}
+    - {fileID: -341538092, guid: e7083cc9d1a17414785e4ba7df8fbdcf, type: 3}
+    - {fileID: -1916280099, guid: e7083cc9d1a17414785e4ba7df8fbdcf, type: 3}
+  - frames:
+    - {fileID: -8508457897440224636, guid: 6f77df62769b1417aac320d493629550, type: 3}
+    - {fileID: 1623787260, guid: 6f77df62769b1417aac320d493629550, type: 3}
+    - {fileID: 1883445000, guid: 6f77df62769b1417aac320d493629550, type: 3}
+    - {fileID: -349453438, guid: 6f77df62769b1417aac320d493629550, type: 3}

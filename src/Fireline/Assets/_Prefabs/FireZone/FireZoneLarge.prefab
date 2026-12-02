@@ -2511,6 +2511,7 @@ GameObject:
   - component: {fileID: 1826776188794717789}
   - component: {fileID: 4049022197182683722}
   - component: {fileID: 647609004011232809}
+  - component: {fileID: 2439292668368509825}
   m_Layer: 0
   m_Name: FireZoneLarge
   m_TagString: Untagged
@@ -2611,6 +2612,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6481445671998833721}
   m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &2439292668368509825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6481445671998833721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cf3e6de1f77e4fbb930a7d35891f006, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Fireline.Gameplay::FireZoneAudio
+  smallFire: {fileID: 11400000, guid: 13dbf614f33834b05bb7e4ceacb8281e, type: 2}
+  mediumFire: {fileID: 11400000, guid: 8bdc85baabc6e4dc2aa8fbd09d1816be, type: 2}
+  largeFire: {fileID: 11400000, guid: fabe8c7baff6340be8e21ff3da797478, type: 2}
+  smallBelow: 1.5
+  largeFrom: 4
+  quietestWhenWeak: 0.35
 --- !u!1 &7651311355698020864
 GameObject:
   m_ObjectHideFlags: 0

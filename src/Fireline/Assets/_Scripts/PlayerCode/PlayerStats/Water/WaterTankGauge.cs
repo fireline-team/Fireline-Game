@@ -172,7 +172,7 @@ public class WaterTankGauge : MonoBehaviour
     private void Build()
     {
         // One upright root beside the player; the bars are flat quads on it.
-        var root = new GameObject("Water Gauge").transform;
+        var root = new GameObject("Water Gauge", typeof(PlayerOverlayVisual)).transform;
         root.SetParent(transform, false);
         root.localPosition = new Vector3(offset.x, 0f, 0f) + TiltedView.Up * offset.y;
         root.rotation = TiltedView.StandingRotation;

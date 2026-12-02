@@ -62,6 +62,13 @@ public class PlayerRing : MonoBehaviour
 
     private static Sprite _builtIn;
     private static Sprite _builtInArrow;
+
+    /// <summary>Ring width on the ground (other overlays size themselves around it).</summary>
+    public float Diameter => diameter;
+    /// <summary>The ring's center relative to the player.</summary>
+    public Vector2 Offset => offset;
+    /// <summary>The ring's draw order.</summary>
+    public int SortingOrder => sortingOrder;
     private static float _builtInThickness = -1f;
 
     private SpriteRenderer _ring;
@@ -76,11 +83,11 @@ public class PlayerRing : MonoBehaviour
         _health = GetComponent<PlayerHealth>();
         _aim = GetComponent<PlayerController>();
 
-        var ring = new GameObject("Player Ring");
+        var ring = new GameObject("Player Ring", typeof(PlayerOverlayVisual));
         ring.transform.SetParent(transform, false);
         _ring = ring.AddComponent<SpriteRenderer>();
 
-        var arrow = new GameObject("Aim Arrow");
+        var arrow = new GameObject("Aim Arrow", typeof(PlayerOverlayVisual));
         arrow.transform.SetParent(transform, false);
         _arrow = arrow.AddComponent<SpriteRenderer>();
         Apply();

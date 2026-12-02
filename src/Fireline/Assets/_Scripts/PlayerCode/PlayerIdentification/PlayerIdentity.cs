@@ -2,7 +2,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 /// <summary>
-/// The one place that answers "who is this player?": their index, name, color and portrait.
+/// The one place that answers "who is this player?": their index, name, color, uniform and portrait.
 /// Rings, the HUD, hoses and status badges all ask this instead of working it out themselves.
 ///
 /// Put it on the Player prefab and assign the roster. Without a roster (or with an empty
@@ -47,6 +47,15 @@ public class PlayerIdentity : MonoBehaviour
             var rules = HoseWaterRules.ForPlayer(gameObject);
             return rules != null ? rules.GetHoseColor(Index) : PlayerHoseConnection.ColorForPlayer(Index);
         }
+    }
+
+    // Dress the player in their profile's uniform. Start, not Awake: the player index is set by then.
+    private void Start()
+    {
+        var body = Profile != null ? Profile.BodySprites : null;
+        if (body == null) return;
+        var sprite = GetComponentInChildren<DirectionalSprite>();
+        if (sprite != null) sprite.SetSprites(body);
     }
 
     /// <summary>The identity on a player, adding one (with no roster) if it's missing.</summary>
