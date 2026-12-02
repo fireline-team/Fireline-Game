@@ -12,11 +12,8 @@ namespace Fireline.Missions
         [SerializeField] private Vector2 farArrowSize = new Vector2(144, 120);
         [Tooltip("Ground distance from the nearest standing player where arrow growth starts/ends.")]
         [SerializeField] private Vector2 arrowDistanceRange = new Vector2(10, 60);
-        [SerializeField, Min(12)] private int objectiveLabelFontSize = 18;
 
         private FireRescueMission mission;
-        private GUIStyle panel, marker;
-        private float markerTop = 140f;
         private LineRenderer evacuationRing;
         private Material ringMaterial;
         private Canvas arrowCanvas;
@@ -24,7 +21,6 @@ namespace Fireline.Missions
         private PlayerRescueArrow evacuationArrow;
         private readonly List<CivilianEscort> civilians = new List<CivilianEscort>();
         private readonly List<PlayerRescueArrow> civilianArrows = new List<PlayerRescueArrow>();
-        private readonly List<ObjectiveMarker> targetMarkers = new List<ObjectiveMarker>();
         private void LateUpdate()
         {
             var camera = Camera.main;
@@ -97,6 +93,7 @@ namespace Fireline.Missions
         private void Awake()
         {
             mission = GetComponent<FireRescueMission>();
+            if (GetComponent<MissionAnnouncements>() == null) gameObject.AddComponent<MissionAnnouncements>();
             var root = new GameObject("Mission direction arrows", typeof(RectTransform), typeof(Canvas), typeof(CanvasGroup));
             root.transform.SetParent(transform, false);
             arrowCanvas = root.GetComponent<Canvas>();
@@ -119,89 +116,5 @@ namespace Fireline.Missions
         }
         private void OnEnable() { if (arrowCanvas != null) arrowCanvas.gameObject.SetActive(true); }
         private void OnDisable() { if (arrowCanvas != null) arrowCanvas.gameObject.SetActive(false); }
-        private void OnGUI()
-        {
-            if (mission == null) return;
-            panel ??= new GUIStyle(GUI.skin.box) { fontSize = 18, alignment = TextAnchor.MiddleCenter, wordWrap = true };
-            marker ??= new GUIStyle(GUI.skin.box) { alignment = TextAnchor.MiddleCenter, wordWrap = true };
-            marker.fontSize = objectiveLabelFontSize;
-            float width = Mathf.Min(600, Screen.width - 24);
-            string instruction = mission.Instruction + "\n" + mission.CivilianSummary;
-            float panelHeight = Mathf.Max(92, panel.CalcHeight(new GUIContent(instruction), width));
-            Rect instructionRect = new Rect((Screen.width - width) / 2, 12, width, panelHeight);
-            ScreenEdgeObstacle.RecordGUI(this, 0, instructionRect);
-            GUI.Box(instructionRect, instruction, panel);
-            markerTop = 12 + panelHeight + 32;
-            string alert = string.Join("\n", new[] { mission.RescueNotice, mission.RescueAlert }).Trim();
-            if (!string.IsNullOrEmpty(alert))
-            {
-                Color previous = GUI.color;
-                GUI.color = new Color(1, 0.45f, 0.25f);
-                float alertHeight = panel.CalcHeight(new GUIContent(alert), width) + 12;
-                Rect alertRect = new Rect((Screen.width - width) / 2, 18 + panelHeight, width, alertHeight);
-                ScreenEdgeObstacle.RecordGUI(this, 1, alertRect);
-                GUI.Box(alertRect, alert, panel);
-                markerTop = 18 + panelHeight + alertHeight + 28;
-                GUI.color = previous;
-            }
-            var camera = Camera.main;
-            if (camera == null) return;
-            for (int i = 0; i < mission.Objectives.Count && mission.State == FireRescueMission.Phase.Objective; i++)
-            {
-                var site = mission.Objectives[i];
-                var step = mission.GetCurrentStep(site);
-                if (step == null) continue;
-                DrawMarker(camera, site.transform.position, $"OBJECTIVE {i + 1}\n{site.CiviliansWaiting} trapped / {site.CiviliansLost} lost", site.CiviliansInDanger ? new Color(1, 0.45f, 0.25f) : Color.yellow,
-                    i < objectiveArrows.Count ? objectiveArrows[i] : null);
-                if (step is IObjectiveMarkerSource source)
-                {
-                    targetMarkers.Clear();
-                    source.CollectMarkers(targetMarkers);
-                    foreach (var target in targetMarkers)
-                        DrawMarker(camera, target.Position, target.Label, target.Color);
-                }
-            }
-            for (int i = 0; i < civilians.Count; i++)
-                if (civilians[i] != null && !civilians[i].IsResolved)
-                    DrawMarker(camera, civilians[i].transform.position,
-                        $"CIVILIAN {Mathf.CeilToInt(civilians[i].CurrentHealth)}/{civilians[i].MaxHealth:0}",
-                        new Color(0.7f, 0.9f, 1), civilianArrows[i]);
-            if (mission.Spawn != null && mission.ShowEvacuationGuidance)
-                DrawMarker(camera, mission.Spawn.transform.position,
-                    mission.State == FireRescueMission.Phase.Evacuate ? $"EVAC {mission.EvacuationProgress:P0}" : "EVAC",
-                    Color.cyan, evacuationArrow);
-        }
-        private void DrawMarker(Camera camera, Vector3 world, string text, Color color, PlayerRescueArrow arrow = null)
-        {
-            Vector3 screen = camera.WorldToScreenPoint(world);
-            bool outside = screen.z <= 0 || !camera.pixelRect.Contains(new Vector2(screen.x, screen.y));
-            if (outside && (arrow == null || !arrow.gameObject.activeSelf)) return;
-            float labelWidth = Mathf.Min(220, Mathf.Max(1, Screen.width - 16));
-            float labelHeight = Mathf.Max(56, marker.CalcHeight(new GUIContent(text), labelWidth));
-            Vector2 position = new Vector2(screen.x, Screen.height - screen.y);
-            if (outside)
-            {
-                // Keep the label inward from the shared arrow rather than covering its tip.
-                arrow.RefreshPlacement();
-                if (!arrow.gameObject.activeSelf) return;
-                Vector2 arrowPosition = arrow.ScreenPosition;
-                Vector2 inward = (camera.pixelRect.center - arrowPosition).normalized;
-                float labelExtent = Mathf.Abs(inward.x) * labelWidth / 2 + Mathf.Abs(inward.y) * labelHeight / 2;
-                Vector2 label = arrowPosition + inward * (arrow.rectTransform.rect.width / 2 + labelExtent + 12);
-                position = new Vector2(label.x, Screen.height - label.y);
-            }
-            position.x = Mathf.Clamp(position.x, labelWidth / 2 + 8, Mathf.Max(labelWidth / 2 + 8, Screen.width - labelWidth / 2 - 8));
-            position.y = Mathf.Clamp(position.y, Mathf.Min(markerTop, Screen.height - labelHeight / 2 - 8), Mathf.Max(labelHeight / 2 + 8, Screen.height - labelHeight / 2 - 8));
-            if (outside)
-            {
-                Vector2 screenPosition = new Vector2(position.x, Screen.height - position.y);
-                if (!ScreenEdgePlacement.TryPlaceLabel(camera.pixelRect, screenPosition, new Vector2(labelWidth, labelHeight) / 2, out screenPosition)) return;
-                position = new Vector2(screenPosition.x, Screen.height - screenPosition.y);
-            }
-            Color previous = GUI.color;
-            GUI.color = color;
-            GUI.Box(new Rect(position.x - labelWidth / 2, position.y - labelHeight / 2, labelWidth, labelHeight), text, marker);
-            GUI.color = previous;
-        }
     }
 }
