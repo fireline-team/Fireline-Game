@@ -79,6 +79,7 @@ public sealed class PixelMinimap : MonoBehaviour
         var group = root.GetComponent<CanvasGroup>();
         group.interactable = group.blocksRaycasts = false;
         panel = MakeRect("Tactical map", root.transform);
+        ScreenEdgeObstacle.Attach(panel.gameObject);
         panel.anchorMin = panel.anchorMax = panel.pivot = new Vector2(1, 0);
         panel.anchoredPosition = new Vector2(-18, 18);
         var background = panel.gameObject.AddComponent<Image>();

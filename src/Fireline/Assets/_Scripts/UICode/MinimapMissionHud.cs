@@ -181,6 +181,7 @@ public sealed class MinimapMissionHud : IDisposable
     private static RectTransform Panel(string name, Transform parent)
     {
         var panel = Rect(name, parent);
+        ScreenEdgeObstacle.Attach(panel.gameObject);
         panel.anchorMin = panel.anchorMax = panel.pivot = new Vector2(1, 0);
         var image = panel.gameObject.AddComponent<Image>();
         image.color = new Color32(10, 15, 21, 245); image.raycastTarget = false;

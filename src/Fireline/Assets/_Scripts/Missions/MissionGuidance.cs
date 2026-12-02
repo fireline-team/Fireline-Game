@@ -128,7 +128,9 @@ namespace Fireline.Missions
             float width = Mathf.Min(600, Screen.width - 24);
             string instruction = mission.Instruction + "\n" + mission.CivilianSummary;
             float panelHeight = Mathf.Max(92, panel.CalcHeight(new GUIContent(instruction), width));
-            GUI.Box(new Rect((Screen.width - width) / 2, 12, width, panelHeight), instruction, panel);
+            Rect instructionRect = new Rect((Screen.width - width) / 2, 12, width, panelHeight);
+            ScreenEdgeObstacle.RecordGUI(this, 0, instructionRect);
+            GUI.Box(instructionRect, instruction, panel);
             markerTop = 12 + panelHeight + 32;
             string alert = string.Join("\n", new[] { mission.RescueNotice, mission.RescueAlert }).Trim();
             if (!string.IsNullOrEmpty(alert))
@@ -136,7 +138,9 @@ namespace Fireline.Missions
                 Color previous = GUI.color;
                 GUI.color = new Color(1, 0.45f, 0.25f);
                 float alertHeight = panel.CalcHeight(new GUIContent(alert), width) + 12;
-                GUI.Box(new Rect((Screen.width - width) / 2, 18 + panelHeight, width, alertHeight), alert, panel);
+                Rect alertRect = new Rect((Screen.width - width) / 2, 18 + panelHeight, width, alertHeight);
+                ScreenEdgeObstacle.RecordGUI(this, 1, alertRect);
+                GUI.Box(alertRect, alert, panel);
                 markerTop = 18 + panelHeight + alertHeight + 28;
                 GUI.color = previous;
             }
@@ -178,7 +182,9 @@ namespace Fireline.Missions
             if (outside)
             {
                 // Keep the label inward from the shared arrow rather than covering its tip.
-                Vector2 arrowPosition = arrow.rectTransform.anchoredPosition;
+                arrow.RefreshPlacement();
+                if (!arrow.gameObject.activeSelf) return;
+                Vector2 arrowPosition = arrow.ScreenPosition;
                 Vector2 inward = (camera.pixelRect.center - arrowPosition).normalized;
                 float labelExtent = Mathf.Abs(inward.x) * labelWidth / 2 + Mathf.Abs(inward.y) * labelHeight / 2;
                 Vector2 label = arrowPosition + inward * (arrow.rectTransform.rect.width / 2 + labelExtent + 12);
@@ -186,6 +192,12 @@ namespace Fireline.Missions
             }
             position.x = Mathf.Clamp(position.x, labelWidth / 2 + 8, Mathf.Max(labelWidth / 2 + 8, Screen.width - labelWidth / 2 - 8));
             position.y = Mathf.Clamp(position.y, Mathf.Min(markerTop, Screen.height - labelHeight / 2 - 8), Mathf.Max(labelHeight / 2 + 8, Screen.height - labelHeight / 2 - 8));
+            if (outside)
+            {
+                Vector2 screenPosition = new Vector2(position.x, Screen.height - position.y);
+                if (!ScreenEdgePlacement.TryPlaceLabel(camera.pixelRect, screenPosition, new Vector2(labelWidth, labelHeight) / 2, out screenPosition)) return;
+                position = new Vector2(screenPosition.x, Screen.height - screenPosition.y);
+            }
             Color previous = GUI.color;
             GUI.color = color;
             GUI.Box(new Rect(position.x - labelWidth / 2, position.y - labelHeight / 2, labelWidth, labelHeight), text, marker);

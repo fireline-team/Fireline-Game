@@ -78,3 +78,17 @@ font shrinking is disabled; panels grow and checklist rows wrap/scroll instead.
 Edit the prefab outside Play Mode to persist values. Scene-instance overrides
 can override the prefab values. Game-view preview scaling also affects how large
 the UI looks in the editor; judge readability at the intended game resolution.
+
+### Screen-edge arrows
+
+Objective, evacuation, civilian, and downed-player arrows slide along the screen
+perimeter to avoid player HUDs, the minimap, timer/checklist, and mission/pause
+panels. Placement uses the current panel bounds after UI layout, including canvas
+scaling and checklist expansion. Objective labels also avoid these panels.
+
+New screen-space HUD panels can opt in by adding `ScreenEdgeObstacle`. Enable
+**Include Child Graphics** for containers whose visible artwork extends outside
+their rectangle; transparent container images are ignored in that mode. The
+screen and panel clearance is controlled by `Gap` in `ScreenEdgePlacement.cs`
+(currently 8 pixels). If the entire perimeter is covered, arrows hide until there
+is room again.
