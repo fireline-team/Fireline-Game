@@ -191,7 +191,7 @@ public static class EnemyFireVerification
             if (peak <= 1.1f) throw new Exception("Enemy sprite did not produce HDR emission: " + peak);
             report.AppendLine("PASS original sprite alpha preserved; HDR peak = " + peak);
             int tintCount = 0;
-            foreach (string guid in AssetDatabase.FindAssets("t:EnemyDefinition", new[] { "Assets/_Configs" }))
+            foreach (string guid in AssetDatabase.FindAssets("t:EnemyDefinition", new[] { "Assets/_ScriptableObjects" }))
             {
                 var definition = AssetDatabase.LoadAssetAtPath<EnemyDefinition>(AssetDatabase.GUIDToAssetPath(guid));
                 sprite.color = definition.Tint;
