@@ -33,6 +33,8 @@ namespace Game.Runtime
         [SerializeField, Min(0.1f)] private float reflectSpeedMultiplier = 1.5f;
         [Tooltip("Damage a parried shot deals to the enemy it hits.")]
         [SerializeField, Min(0f)] private float reflectDamage = 25f;
+        [Tooltip("A parried shot changes to this color, so it's clear it's now on the players' side.")]
+        [SerializeField] private Color parriedColor = new Color(0.3f, 0.65f, 1f);
 
         [Header("Looks")]
         [Tooltip("Optional. A prefab with an EnemyProjectile on it, for custom art/effects. Leave empty to build one from the sprite below.")]
@@ -54,6 +56,7 @@ namespace Game.Runtime
             Radius = radius,
             ReflectSpeedMultiplier = reflectSpeedMultiplier,
             ReflectDamage = reflectDamage,
+            ReflectColor = parriedColor,
         };
 
         private EnemyProjectile Spawn()

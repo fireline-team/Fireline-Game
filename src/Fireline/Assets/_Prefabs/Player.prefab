@@ -519,6 +519,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 4294967295
   parryRefundsCooldown: 1
+  catchShotsDuringSwing: 1
   alwaysShowGizmo: 1
 --- !u!114 &2627532492962399250
 MonoBehaviour:
@@ -678,6 +679,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Fireline.Gameplay::PlayerAudio
   axeSwing: {fileID: 11400000, guid: 18b22757e0d8c4a77bd6144850fe9f32, type: 2}
+  parry: {fileID: 11400000, guid: 94643a39f82d349da84479ccfacc5880, type: 2}
+  accentMultiParries: 1
+  pitchPerExtraParry: 0.06
   hoseSpray: {fileID: 11400000, guid: e1303952b02b447838c299629c7a9a27, type: 2}
 --- !u!1 &1376534921308105634
 GameObject:

@@ -8,7 +8,7 @@ namespace Game.Runtime
     /// first player it touches (rolling players dodge it).
     ///
     /// It's an AxeParryable: swing the axe into it and it flies back the way you aimed, faster,
-    /// and now hurts enemies instead of players.
+    /// turns the Reflect Color (blue by default), and now hurts enemies instead of players.
     ///
     /// RangedAttackAbility builds one automatically from a sprite, or you can make a prefab with
     /// this component (plus a trigger Collider2D) and assign it there for custom art/effects.
@@ -25,6 +25,8 @@ namespace Game.Runtime
             public float Radius;
             public float ReflectSpeedMultiplier;
             public float ReflectDamage;
+            /// <summary>The shot's color once parried. Leave clear (alpha 0) to keep its color.</summary>
+            public Color ReflectColor;
         }
 
         private static readonly List<Collider2D> Overlaps = new List<Collider2D>(16);
@@ -157,6 +159,19 @@ namespace Game.Runtime
             _dieAt = Time.time + _settings.Lifetime;
             _reflected = true;
             IsParryable = false; // can't be bounced back and forth by the same swing
+            if (_settings.ReflectColor.a > 0f) Recolor(_settings.ReflectColor);
+        }
+
+        // Tints all of the shot's art, so prefabs with several sprites change too.
+        private void Recolor(Color color)
+        {
+            foreach (var sprite in GetComponentsInChildren<SpriteRenderer>())
+                sprite.color = color;
+            foreach (var trail in GetComponentsInChildren<TrailRenderer>())
+            {
+                trail.startColor = color;
+                trail.endColor = new Color(color.r, color.g, color.b, 0f);
+            }
         }
 
         private void Die() => Destroy(gameObject);

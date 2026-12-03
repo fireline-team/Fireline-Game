@@ -22,6 +22,12 @@ public sealed class AudioHandle
         if (IsPlaying) _voice.Multiplier = UnityEngine.Mathf.Clamp01(multiplier);
     }
 
+    /// <summary>Raises (or lowers, if negative) the pitch of the playing sound.</summary>
+    public void AddPitch(float amount)
+    {
+        if (IsPlaying) _voice.Source.pitch = UnityEngine.Mathf.Clamp(_voice.Source.pitch + amount, 0.1f, 3f);
+    }
+
     /// <summary>Stops the sound, fading out over the cue's Fade Out (or the given seconds).</summary>
     public void Stop(float? fadeSeconds = null)
     {

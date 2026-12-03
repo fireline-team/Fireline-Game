@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Fireline.Gameplay::AudioCue
   clips:
   - {fileID: 8300000, guid: 0d191f0abe7894e388f76e790fbcea23, type: 3}
-  volumeMin: 0.9
-  volumeMax: 1
+  volumeMin: 0.2
+  volumeMax: 0.3
   pitchMin: 0.95
   pitchMax: 1.05
   loop: 1

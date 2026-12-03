@@ -17,6 +17,10 @@ MonoBehaviour:
   maxHealth: 5
   contactDamage: 7
   knockbackResistance: 0
+  keepDistance: 0
+  riseDuration: 0.6
+  abilities:
+  - {fileID: 11400000, guid: 216225a21efe14fb3be7d8c2f598d289, type: 2}
   spriteVariants:
   - {fileID: 177952670, guid: 7a72b1ee4b8984c8082f570d486c6b9c, type: 3}
   tint: {r: 0.08627452, g: 0.62352943, b: 0.17617168, a: 1}
