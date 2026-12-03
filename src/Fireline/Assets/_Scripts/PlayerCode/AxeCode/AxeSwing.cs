@@ -47,8 +47,11 @@ public class AxeSwing : MonoBehaviour
     [SerializeField] private LayerMask hitLayers = ~0;
 
     [Header("Parry")]
-    [Tooltip("A successful parry makes the axe ready again as soon as the swing ends.")]
+    [Tooltip("A successful parry resets the axe cooldown on the spot, so you can swing again as soon as this swing ends.")]
     [SerializeField] private bool parryRefundsCooldown = true;
+    [Tooltip("Parry shots the moment they're inside the arc, at any point during the swing, instead of waiting for " +
+             "the blade to sweep to them. Catches several shots at once, and shots that fly in mid-swing.")]
+    [SerializeField] private bool catchShotsDuringSwing = true;
 
     [Header("Gizmo")]
     [Tooltip("Draw the hitbox even when the player isn't selected.")]
@@ -203,6 +206,7 @@ public class AxeSwing : MonoBehaviour
         _progress = Mathf.Min(1f, _progress + Time.deltaTime / swingDuration);
         _sweptAngle = (_endAngle - _startAngle) * Mathf.Clamp01(swingCurve.Evaluate(_progress));
         ResolvePassedTargets();
+        if (_swinging && catchShotsDuringSwing) CatchIncomingShots();
 
         if (_progress >= 1f) FinishSwing();
     }
@@ -253,8 +257,14 @@ public class AxeSwing : MonoBehaviour
 
             col.GetComponentsInParent(false, _componentBuffer);
             for (int c = 0; c < _componentBuffer.Count; c++)
-                if (_seen.Add(_componentBuffer[c]))
-                    _pending.Add(new PendingHit { Target = _componentBuffer[c], Hit = hit, Angle = angle });
+            {
+                IAxeHittable target = _componentBuffer[c];
+                if (!_seen.Add(target)) continue;
+                // Shots are parried on frame one rather than when the blade gets there,
+                // so a fast one can't reach the player first.
+                float hitAngle = catchShotsDuringSwing && target is AxeParryable ? _startAngle : angle;
+                _pending.Add(new PendingHit { Target = target, Hit = hit, Angle = hitAngle });
+            }
         }
     }
 
@@ -279,25 +289,64 @@ public class AxeSwing : MonoBehaviour
             p.Done = true;
             _pending[i] = p;
 
-            if (p.Target is UnityEngine.Object obj && obj == null) continue; // destroyed by an earlier hit
-            if (p.Target is Behaviour b && !b.isActiveAndEnabled) continue;  // e.g. despawned to a pool
-
-            AxeHitResult outcome = p.Target.OnAxeHit(p.Hit);
-            switch (outcome)
-            {
-                case AxeHitResult.Hit:
-                    _result.Hits++;
-                    break;
-                case AxeHitResult.Parried:
-                    _result.Parries++;
-                    Parried?.Invoke(p.Hit, p.Target);
-                    break;
-            }
-            if (outcome != AxeHitResult.Ignored)
-                TargetHit?.Invoke(p.Hit, p.Target, outcome);
-
-            if (!_swinging) return; // a handler ended the swing (e.g. the player died)
+            if (!Resolve(p.Target, p.Hit)) return;
         }
+    }
+
+    // Shots that fly into the arc after the swing started: parry them as soon as they're in.
+    private void CatchIncomingShots()
+    {
+        Vector2 origin = Origin;
+        Vector2 facing = _swingFacing;
+
+        Physics2D.SyncTransforms(); // projectiles move their Transforms directly
+        var filter = new ContactFilter2D { useTriggers = true };
+        filter.SetLayerMask(hitLayers);
+        Physics2D.OverlapCircle(origin, range, filter, _colliderHits);
+
+        for (int i = 0; i < _colliderHits.Count; i++)
+        {
+            Collider2D col = _colliderHits[i];
+            if (col == null || col.transform.IsChildOf(transform)) continue;
+
+            Vector2 point = col.ClosestPoint(origin);
+            if (!IsInArc(origin, facing, range, arcDegrees, point, 0f, out float distance)) continue;
+
+            col.GetComponentsInParent(false, _componentBuffer);
+            for (int c = 0; c < _componentBuffer.Count; c++)
+            {
+                IAxeHittable target = _componentBuffer[c];
+                if (!(target is AxeParryable) || !_seen.Add(target)) continue;
+
+                Vector2 direction = distance <= 0.05f ? facing : (point - origin) / distance;
+                var hit = new AxeHit(this, origin, facing, direction, point, damage, knockback);
+                if (!Resolve(target, hit)) return;
+            }
+        }
+    }
+
+    /// <summary>Hits one target and reports it. Returns false if that ended the swing.</summary>
+    private bool Resolve(IAxeHittable target, AxeHit hit)
+    {
+        if (target is UnityEngine.Object obj && obj == null) return true; // destroyed by an earlier hit
+        if (target is Behaviour b && !b.isActiveAndEnabled) return true;  // e.g. despawned to a pool
+
+        AxeHitResult outcome = target.OnAxeHit(hit);
+        switch (outcome)
+        {
+            case AxeHitResult.Hit:
+                _result.Hits++;
+                break;
+            case AxeHitResult.Parried:
+                _result.Parries++;
+                if (parryRefundsCooldown) _readyAt = Time.time; // ready the moment this swing ends
+                Parried?.Invoke(hit, target);
+                break;
+        }
+        if (outcome != AxeHitResult.Ignored)
+            TargetHit?.Invoke(hit, target, outcome);
+
+        return _swinging; // false if a handler ended the swing (e.g. the player died)
     }
 
     /// <summary>

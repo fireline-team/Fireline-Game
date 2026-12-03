@@ -78,3 +78,37 @@ font shrinking is disabled; panels grow and checklist rows wrap/scroll instead.
 Edit the prefab outside Play Mode to persist values. Scene-instance overrides
 can override the prefab values. Game-view preview scaling also affects how large
 the UI looks in the editor; judge readability at the intended game resolution.
+
+### Screen-edge arrows
+
+Objective, evacuation, civilian, and downed-player arrows slide along the screen
+perimeter to avoid player HUDs, the minimap, timer/checklist, and announcement/pause
+panels. Placement uses the current panel bounds after UI layout, including canvas
+scaling and checklist expansion. The former debug objective labels are no longer drawn.
+
+New screen-space HUD panels can opt in by adding `ScreenEdgeObstacle`. Enable
+**Include Child Graphics** for containers whose visible artwork extends outside
+their rectangle; transparent container images are ignored in that mode. The
+screen and panel clearance is controlled by `Gap` in `ScreenEdgePlacement.cs`
+(currently 8 pixels). If the entire perimeter is covered, arrows hide until there
+is room again.
+
+### Announcements
+
+`MissionGuidance` automatically creates `MissionAnnouncements` if one is not
+already attached to the mission object. The old top-center debug status panel
+and world-space objective/civilian/crate text are removed; arrows and the minimap
+checklist remain.
+
+Announcements use the same `TMP_Settings.defaultFontAsset` as the minimap text,
+with dark square panels, readable 30px text, and warning/success colors. Up to
+three messages appear at top center, with urgent messages first. Civilian danger
+countdowns update in place until resolved; downed/revived players, objective
+completion, civilian losses/rescues, extraction readiness, and mission completion
+produce temporary messages. Time pauses with gameplay, and a new mission clears
+old messages. Active panels participate in screen-edge arrow avoidance.
+
+To customize before Play Mode, add **Mission Announcements** to the object with
+**Mission Guidance** and adjust **Font Size**, **Message Duration**, and **Banner
+Width**. Other gameplay systems can call `Post(key, text, color, priority,
+duration)`; reusing a key replaces its message instead of creating duplicates.

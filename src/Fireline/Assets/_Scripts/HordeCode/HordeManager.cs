@@ -240,6 +240,21 @@ namespace Game.Runtime
             return nearest >= 0 ? HordeSteering.Seek(pos, _playerPositions[nearest], stopDistance) : PlaneVector.Zero;
         }
 
+        /// <summary>How many living enemies are within <paramref name="radius"/> of a point (e.g. crowding a player).</summary>
+        public int CountEnemiesWithin(Vector2 point, float radius)
+        {
+            float r2 = radius * radius;
+            int count = 0;
+            for (int i = 0; i < _enemies.Count; i++)
+            {
+                HordeEnemy enemy = _enemies[i];
+                if (enemy == null) continue;
+                Vector2 offset = (Vector2)enemy.CachedTransform.position - point;
+                if (offset.sqrMagnitude <= r2) count++;
+            }
+            return count;
+        }
+
         public bool TryGetNearestPlayer(Vector2 from, out Vector2 position)
         {
             int nearest = HordeSteering.FindNearest(new PlaneVector(from.x, from.y), _playerPositions);

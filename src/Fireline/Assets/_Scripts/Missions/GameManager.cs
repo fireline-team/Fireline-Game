@@ -187,7 +187,9 @@ namespace Fireline.Missions
             button ??= new GUIStyle(GUI.skin.button) { fontSize = 20, fixedHeight = 48 };
             if (State == SessionState.Playing)
             {
-                if (GUI.Button(new Rect(Screen.width - 180, 16, 164, 44), "Pause (Esc)", button)) TogglePause();
+                Rect pauseRect = new Rect(Screen.width - 180, 16, 164, 44);
+                ScreenEdgeObstacle.RecordGUI(this, 0, pauseRect);
+                if (GUI.Button(pauseRect, "Pause (Esc)", button)) TogglePause();
                 return;
             }
             Color color = GUI.color;

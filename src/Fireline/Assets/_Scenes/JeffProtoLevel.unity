@@ -7232,7 +7232,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1350243984}
+  - {fileID: 5449008155245769817}
   - {fileID: 72392643}
   - {fileID: 69018019}
   - {fileID: 1421904067}
@@ -7333,6 +7333,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 323568f13ad941049e10146d23a98d3f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Fireline.Gameplay::Fireline.Missions.MissionGuidance
+  nearArrowSize: {x: 96, y: 80}
+  farArrowSize: {x: 144, y: 120}
+  arrowDistanceRange: {x: 10, y: 60}
 --- !u!114 &981549151
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -33602,105 +33605,6 @@ MonoBehaviour:
   warningSeconds: 20
   releaseIntervalSeconds: 1
   civilianPrefab: {fileID: 8727352316659291011, guid: e2111d07cf4714647908ee11aa603964, type: 3}
---- !u!1001 &1350243981
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 916918533}
-    m_Modifications:
-    - target: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.9659259
-      objectReference: {fileID: 0}
-    - target: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0.25881907
-      objectReference: {fileID: 0}
-    - target: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5795169815817078908, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5795169815817078908, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5795169815817078908, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7431508901296952179, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      propertyPath: m_Name
-      value: Enemy Spawn Point
-      objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 2927516857758515646, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-    m_RemovedGameObjects:
-    - {fileID: 8454371885337679463, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7431508901296952179, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1350243983}
-  m_SourcePrefab: {fileID: 100100000, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
---- !u!1 &1350243982 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7431508901296952179, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-  m_PrefabInstance: {fileID: 1350243981}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1350243983
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1350243982}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5b4761c7ccf954e0488bbc338b41fff0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Fireline.Gameplay::Game.Runtime.EnemySpawnPoint
-  scatterRadius: 1.5
-  cooldown: 4
-  useForAmbient: 1
---- !u!4 &1350243984 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
-  m_PrefabInstance: {fileID: 1350243981}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1350451617
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -38905,6 +38809,68 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 8984695239606287088, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
   m_PrefabInstance: {fileID: 3036368445105292911}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &4893086840622963710
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 916918533}
+    m_Modifications:
+    - target: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9659259
+      objectReference: {fileID: 0}
+    - target: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.25881907
+      objectReference: {fileID: 0}
+    - target: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5268250901440292015, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+      propertyPath: m_Name
+      value: Enemy Spawn Point
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+--- !u!4 &5449008155245769817 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3532829897660315751, guid: d5f90ef283efb41dab5c714c870e4ab4, type: 3}
+  m_PrefabInstance: {fileID: 4893086840622963710}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &5752573726382584569
 PrefabInstance:
