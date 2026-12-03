@@ -141,6 +141,7 @@ public class PlayerHud : MonoBehaviour
 
     private void Awake()
     {
+        ScreenEdgeObstacle.Attach(gameObject, true);
         if (axeIcon != null) _axeBaseScale = axeIcon.rectTransform.localScale;
         if (shakeTarget != null) _shakeBase = shakeTarget.anchoredPosition;
     }
