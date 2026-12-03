@@ -119,6 +119,133 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &40273183
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 40273184}
+  - component: {fileID: 40273186}
+  - component: {fileID: 40273185}
+  m_Layer: 0
+  m_Name: Street Light (14)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &40273184
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 40273183}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.036377605, y: -0.24734887, z: 0.14088407, w: 0.9579389}
+  m_LocalPosition: {x: -94.4, y: -84.8, z: -9.59}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 628426087}
+  m_LocalEulerAnglesHint: {x: 8.013, y: -27.918, z: 14.738}
+--- !u!114 &40273185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 40273183}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 1
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &40273186
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 40273183}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 0
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 30
+  m_Range: 30
+  m_SpotAngle: 108.837585
+  m_InnerSpotAngle: 52.820152
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 0.8
+    m_Bias: 0.05
+    m_NormalBias: 0.15
+    m_NearPlane: 0.19999981
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 1
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 3
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1001 &50941890
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -205,11 +332,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -497,7 +624,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -505,7 +632,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -776,7 +903,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -784,7 +911,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -836,7 +963,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -844,7 +971,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -1067,11 +1194,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -1372,7 +1499,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -1380,7 +1507,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -1520,6 +1647,133 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8984695239606287088, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
   m_PrefabInstance: {fileID: 126953731}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &135282173
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 135282174}
+  - component: {fileID: 135282176}
+  - component: {fileID: 135282175}
+  m_Layer: 0
+  m_Name: Street Light (12)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &135282174
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 135282173}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -126.9, y: -57.8, z: -9.59}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 628426087}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &135282175
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 135282173}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 1
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &135282176
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 135282173}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 0
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 30
+  m_Range: 30
+  m_SpotAngle: 108.837585
+  m_InnerSpotAngle: 52.820152
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 0.8
+    m_Bias: 0.05
+    m_NormalBias: 0.15
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 0
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1001 &169666738
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1606,11 +1860,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -1904,7 +2158,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -1912,7 +2166,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -2154,7 +2408,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -2162,7 +2416,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -2475,11 +2729,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -2790,7 +3044,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -2798,7 +3052,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3076,11 +3330,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3254,7 +3508,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3262,7 +3516,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3326,7 +3580,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3334,7 +3588,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3578,11 +3832,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3864,7 +4118,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3872,7 +4126,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -4216,7 +4470,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -4224,7 +4478,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -4615,7 +4869,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -4623,7 +4877,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -7056,11 +7310,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -7277,6 +7531,133 @@ Light:
     m_Strength: 1
     m_Bias: 0.05
     m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 0
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!1 &528622912
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 528622913}
+  - component: {fileID: 528622915}
+  - component: {fileID: 528622914}
+  m_Layer: 0
+  m_Name: Street Light (11)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &528622913
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528622912}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -79.2, y: -61.2, z: -9.59}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 628426087}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &528622914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528622912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 1
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &528622915
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 528622912}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 0
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 30
+  m_Range: 30
+  m_SpotAngle: 108.837585
+  m_InnerSpotAngle: 52.820152
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 0.8
+    m_Bias: 0.05
+    m_NormalBias: 0.15
     m_NearPlane: 0.2
     m_CullingMatrixOverride:
       e00: 1
@@ -7872,11 +8253,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -8114,11 +8495,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -8293,6 +8674,12 @@ Transform:
   - {fileID: 415608150}
   - {fileID: 2077784536}
   - {fileID: 737294975}
+  - {fileID: 528622913}
+  - {fileID: 135282174}
+  - {fileID: 1835680989}
+  - {fileID: 40273184}
+  - {fileID: 866419748}
+  - {fileID: 1736463336}
   - {fileID: 1954513109}
   - {fileID: 1679775119}
   - {fileID: 1009795636}
@@ -8440,11 +8827,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -8618,7 +9005,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -8626,7 +9013,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -8678,7 +9065,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -8686,7 +9073,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -8904,11 +9291,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -9136,11 +9523,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -9441,11 +9828,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -9738,11 +10125,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -10042,11 +10429,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -10324,11 +10711,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -10562,7 +10949,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -10570,7 +10957,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -10788,11 +11175,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -10966,7 +11353,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -10974,7 +11361,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -11252,11 +11639,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -11430,7 +11817,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -11438,7 +11825,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -11752,11 +12139,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -11974,11 +12361,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -12058,6 +12445,133 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8984695239606287088, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
   m_PrefabInstance: {fileID: 852128103}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &866419747
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 866419748}
+  - component: {fileID: 866419750}
+  - component: {fileID: 866419749}
+  m_Layer: 0
+  m_Name: Street Light (15)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &866419748
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 866419747}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.101293564, y: -0.22857046, z: 0.39229235, w: 0.8852129}
+  m_LocalPosition: {x: -33.9, y: -119.5, z: -9.59}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 628426087}
+  m_LocalEulerAnglesHint: {x: 21.018, y: -20.388, z: 43.981}
+--- !u!114 &866419749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 866419747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 1
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &866419750
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 866419747}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 0
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 30
+  m_Range: 30
+  m_SpotAngle: 108.837585
+  m_InnerSpotAngle: 52.820152
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 0.8
+    m_Bias: 0.05
+    m_NormalBias: 0.15
+    m_NearPlane: 0.19999981
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 1
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 3
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1001 &884409165
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12220,7 +12734,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -12228,7 +12742,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -12657,7 +13171,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -12665,7 +13179,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -12903,7 +13417,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -12911,7 +13425,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -13578,11 +14092,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -14148,11 +14662,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -14338,11 +14852,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -14663,7 +15177,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -14671,7 +15185,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3095692,11 +3096206,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3095870,7 +3096384,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3095878,7 +3096392,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3095942,7 +3096456,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3095950,7 +3096464,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3096267,7 +3096781,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3096275,7 +3096789,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3096663,7 +3097177,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3096671,7 +3097185,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3096982,7 +3097496,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3096990,7 +3097504,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3097224,7 +3097738,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3097232,7 +3097746,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3097526,7 +3098040,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3097534,7 +3098048,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3097758,11 +3098272,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3098349,11 +3098863,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3098648,11 +3099162,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3098878,7 +3099392,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3098886,7 +3099400,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3099120,7 +3099634,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3099128,7 +3099642,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3099277,14 +3099791,6 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2546865857202972888, guid: c33002b57b2e6e34aaf110c60d6ee3ee, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 7.8903494
-      objectReference: {fileID: 0}
-    - target: {fileID: 2546865857202972888, guid: c33002b57b2e6e34aaf110c60d6ee3ee, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 12.032989
-      objectReference: {fileID: 0}
-    - target: {fileID: 2546865857202972888, guid: c33002b57b2e6e34aaf110c60d6ee3ee, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.9
       objectReference: {fileID: 0}
@@ -3099327,18 +3099833,6 @@ PrefabInstance:
     - target: {fileID: 6481445671998833721, guid: c33002b57b2e6e34aaf110c60d6ee3ee, type: 3}
       propertyPath: m_Name
       value: FireZoneLarge (8)
-      objectReference: {fileID: 0}
-    - target: {fileID: 8376335334240305372, guid: c33002b57b2e6e34aaf110c60d6ee3ee, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.99346185
-      objectReference: {fileID: 0}
-    - target: {fileID: 8376335334240305372, guid: c33002b57b2e6e34aaf110c60d6ee3ee, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0.11416459
-      objectReference: {fileID: 0}
-    - target: {fileID: 8376335334240305372, guid: c33002b57b2e6e34aaf110c60d6ee3ee, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3099431,11 +3099925,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3099483,11 +3099977,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3099661,7 +3100155,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3099669,7 +3100163,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3099947,11 +3100441,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3100187,7 +3100681,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3100195,7 +3100689,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3100662,11 +3101156,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3100940,7 +3101434,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3100948,7 +3101442,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3101440,6 +3101934,133 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5449008156591678164, guid: 42bc52edf4b7e42d7a3f3577d46ef591, type: 3}
   m_PrefabInstance: {fileID: 1714964563}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1736463335
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1736463336}
+  - component: {fileID: 1736463338}
+  - component: {fileID: 1736463337}
+  m_Layer: 0
+  m_Name: Street Light (16)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1736463336
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1736463335}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.20603557, y: -0.14161316, z: 0.79793894, w: 0.548442}
+  m_LocalPosition: {x: -10.2, y: -119.2, z: -9.59}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 628426087}
+  m_LocalEulerAnglesHint: {x: 26.872, y: 11.214, z: 113.684}
+--- !u!114 &1736463337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1736463335}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 1
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1736463338
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1736463335}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 0
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 30
+  m_Range: 30
+  m_SpotAngle: 108.837585
+  m_InnerSpotAngle: 52.820152
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 0.8
+    m_Bias: 0.05
+    m_NormalBias: 0.15
+    m_NearPlane: 0.19999981
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 1
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 3
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1001 &1751093216
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3101588,11 +3102209,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3101818,7 +3102439,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3101826,7 +3102447,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3102122,7 +3102743,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3102130,7 +3102751,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3102418,11 +3103039,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3102708,7 +3103329,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3102716,7 +3103337,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3102800,6 +3103421,133 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8984695239606287088, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
   m_PrefabInstance: {fileID: 1824692519}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1835680988
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1835680989}
+  - component: {fileID: 1835680991}
+  - component: {fileID: 1835680990}
+  m_Layer: 0
+  m_Name: Street Light (13)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1835680989
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1835680988}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -126.5, y: -83.6, z: -9.59}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 628426087}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
+--- !u!114 &1835680990
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1835680988}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 1
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1835680991
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1835680988}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 0
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 30
+  m_Range: 30
+  m_SpotAngle: 108.837585
+  m_InnerSpotAngle: 52.820152
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 0.8
+    m_Bias: 0.05
+    m_NormalBias: 0.15
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 0
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
 --- !u!1001 &1869447274
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3102954,7 +3103702,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3102962,7 +3103710,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3103258,7 +3104006,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3103266,7 +3104014,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3103488,11 +3104236,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3103726,7 +3104474,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3103734,7 +3104482,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3103972,7 +3104720,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3103980,7 +3104728,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3104154,7 +3104902,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3104162,7 +3104910,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3104400,7 +3105148,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3104408,7 +3105156,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3104870,11 +3105618,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3105040,11 +3105788,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3105295,11 +3106043,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3105597,11 +3106345,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3105941,11 +3106689,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3106163,11 +3106911,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3106448,7 +3107196,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3106456,7 +3107204,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3106694,7 +3107442,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3106702,7 +3107450,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3107067,11 +3107815,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3107437,11 +3108185,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3107679,11 +3108427,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3107904,7 +3108652,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_DrawMode
@@ -3107912,7 +3108660,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4161445541628738031, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows
@@ -3108224,11 +3108972,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_CastShadows
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 7506096706342490312, guid: 98093970b78d1426bb0f90bf678464ad, type: 3}
       propertyPath: m_ReceiveShadows

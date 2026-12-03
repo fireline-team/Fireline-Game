@@ -3,6 +3,7 @@ Shader "Fireline/SpriteFlash"
 {
  Properties {
   [PerRendererData] _MainTex ("Sprite", 2D) = "white" {}
+  _Cutoff ("Shadow Alpha Cutoff", Range(0,1)) = 0.5
 
   _FlashColor ("Flash Color", Color) = (1,1,1,1)
   _FlashAmount ("Flash Strength", Range(0,1)) = 0.5
@@ -35,5 +36,6 @@ Shader "Fireline/SpriteFlash"
    ENDHLSL
   }
 
+  UsePass "Fireline/StructureDepth/SHADOWCASTER"
  }
 }
