@@ -13,21 +13,21 @@ MonoBehaviour:
   m_Name: FireSmokeProfile
   m_EditorClassIdentifier: Fireline.Gameplay::Game.Runtime.FireSmokeProfile
   graph: {fileID: 8926484042661614526, guid: 7e55f80e371a41a49baccec7b2086c44, type: 3}
-  rate: 14
+  rate: 7.1
   lifetime: 2.8
-  size: 0.8
+  size: 0.7
   sizeVariation: 0.35
   riseSpeed: 0.75
-  drift: 0.25
-  radius: 0.65
-  spawnHeight: 0.55
+  drift: 0.64
+  radius: 0.44
+  spawnHeight: 0.69
   growth: 2.4
   color: {r: 0.27, g: 0.29, b: 0.32, a: 0.58}
   pixelation:
     enabled: 1
-    pixelSize: 6
+    pixelSize: 13
     strength: 1
     pixelAspect: {x: 1, y: 1}
-    gridOffset: {x: 0, y: 0}
+    gridOffset: {x: 3, y: 0}
     colorSteps: 5
-    alphaCutoff: 0.02
+    alphaCutoff: 0.073
